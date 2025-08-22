@@ -1,0 +1,7 @@
+video_source=rtsp://example.com/stream
+mount_point=/test
+destination_port=8553
+overlay_text=Sample Text
+
+
+
